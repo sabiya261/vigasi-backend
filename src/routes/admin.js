@@ -1,0 +1,11 @@
+const express=require("express");
+const router=express.Router();
+const {adminLogin,getAllRegistrations,getRegistrationById,deleteRegistration,createAdmin}=require("../controllers/adminController");
+const {protect}=require("../middleware/auth");
+router.post("/setup",createAdmin);
+router.post("/login",adminLogin);
+router.use(protect);
+router.get("/registrations",getAllRegistrations);
+router.get("/registrations/:id",getRegistrationById);
+router.delete("/registrations/:id",deleteRegistration);
+module.exports=router;
