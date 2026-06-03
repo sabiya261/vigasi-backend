@@ -1,0 +1,89 @@
+.al-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.al-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.al-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a2e;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.al-subtitle {
+  font-size: 16px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.al-form { display: flex; flex-direction: column; gap: 16px; }
+
+.al-field { display: flex; flex-direction: column; gap: 6px; }
+
+.al-field label { font-size: 14px; font-weight: 600; color: #333; }
+
+.al-field input {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.al-field input:focus { border-color: #1a1a2e; }
+
+.al-btn {
+  margin-top: 8px;
+  padding: 12px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.al-btn:hover { background: #16213e; }
+.al-btn:disabled { background: #999; cursor: not-allowed; }
+
+.al-error {
+  background: #fdecea;
+  color: #c0392b;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.al-back-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.al-back-link span {
+  color: #1a1a2e;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}

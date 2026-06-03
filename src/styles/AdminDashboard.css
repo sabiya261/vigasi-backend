@@ -1,0 +1,239 @@
+.ad-container {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 24px;
+}
+
+.ad-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a1a2e;
+  padding: 16px 24px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.ad-title {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.ad-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.ad-stat-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.ad-stat-card h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.ad-stat-card p {
+  font-size: 14px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.ad-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.ad-filters {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.ad-search {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  min-width: 200px;
+  flex: 1;
+  transition: border 0.2s;
+}
+
+.ad-search:focus { border-color: #1a1a2e; }
+
+.ad-btn-primary {
+  padding: 10px 20px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.ad-btn-primary:hover { background: #16213e; }
+.ad-btn-primary:disabled { background: #999; cursor: not-allowed; }
+
+.ad-btn-danger {
+  padding: 10px 20px;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.ad-btn-danger:hover { background: #c0392b; }
+
+.ad-table-wrapper {
+  background: #fff;
+  border-radius: 12px;
+  overflow-x: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.ad-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ad-table th {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ad-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #444;
+}
+
+.ad-table tr:hover td { background: #fafafa; }
+
+.ad-badge-sent {
+  background: #e6f9f0;
+  color: #1a7a4a;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ad-badge-pending {
+  background: #fff3e0;
+  color: #e67e22;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ad-actions { display: flex; gap: 8px; }
+
+.ad-btn-send {
+  padding: 6px 14px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.ad-btn-send:hover { background: #16213e; }
+.ad-btn-send:disabled { background: #999; cursor: not-allowed; }
+
+.ad-btn-delete {
+  padding: 6px 14px;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.ad-btn-delete:hover { background: #c0392b; }
+
+.ad-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.ad-page-btn {
+  padding: 8px 16px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.ad-page-btn:hover { background: #16213e; }
+.ad-page-btn:disabled { background: #ccc; cursor: not-allowed; }
+
+.ad-loading { color: #888; font-size: 15px; padding: 20px; }
+
+.ad-empty {
+  text-align: center;
+  padding: 40px;
+  background: #fff;
+  border-radius: 12px;
+  color: #888;
+  font-size: 16px;
+}
+
+.ad-success {
+  background: #e6f9f0;
+  color: #1a7a4a;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.ad-error {
+  background: #fdecea;
+  color: #c0392b;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}

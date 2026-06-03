@@ -1,0 +1,99 @@
+.er-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.er-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.er-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a2e;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.er-subtitle {
+  font-size: 16px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.er-form { display: flex; flex-direction: column; gap: 16px; }
+
+.er-field { display: flex; flex-direction: column; gap: 6px; }
+
+.er-field label { font-size: 14px; font-weight: 600; color: #333; }
+
+.er-field input {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.er-field input:focus { border-color: #1a1a2e; }
+
+.er-btn {
+  margin-top: 8px;
+  padding: 12px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.er-btn:hover { background: #16213e; }
+.er-btn:disabled { background: #999; cursor: not-allowed; }
+
+.er-success {
+  background: #e6f9f0;
+  color: #1a7a4a;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.er-error {
+  background: #fdecea;
+  color: #c0392b;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.er-login-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.er-login-link span {
+  color: #1a1a2e;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
